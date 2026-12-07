@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/1f62f96a-9cef-480a-ad35-617cb
 3. Run the app:
    `npm run dev`
 "# LogicLab" 
+"# LogicLab" 
